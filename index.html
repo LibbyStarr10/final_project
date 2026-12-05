@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="BrewLab Roasters is a Shanghai micro-roastery pouring traceable single-origin coffee and teaching precise, repeatable pour-over brewing."
+    />
+    <meta name="theme-color" content="#111111" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="BrewLab Roasters — Precision Roasting, Everyday Ritual"
+    />
+    <meta
+      property="og:description"
+      content="Six traceable single-origin lots, a live pour-over calculator, and a four-stage brew guide from a Shanghai micro-roastery."
+    />
+    <meta property="og:image" content="images/hero-pourover.jpg" />
+    <title>BrewLab Roasters — Precision Roasting, Everyday Ritual</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23F4F3EF' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&amp;family=DM+Sans:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body id="top" data-page="home">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div
+      id="coffeeFactBar"
+      class="coffee-fact-bar"
+      role="status"
+      aria-live="polite"
+    ></div>
+
+    <header class="site-navbar">
+      <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">
+            <img class="brand-logo" src="images/label-logo.png" alt="" width="520" height="512" />
+            <span>BrewLab</span>
+            <span class="brand-sub">ROASTERS</span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="beans.html">Single-Origin Beans</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="guide.html">Brew Guide &amp; Visit</a>
+              </li>
+              <li class="nav-item ms-lg-3">
+                <a class="btn btn-brand btn-sm" href="#calculator"
+                  >Brew Calculator
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="hero-section container" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <img class="cover-stamp" src="images/label-logo.png" alt="BrewLab roasters badge" width="520" height="512" />
+          <p class="eyebrow">
+            SMALL-BATCH MICRO-ROASTERY <span>//</span> SHANGHAI
+          </p>
+          <h1 id="hero-title">
+            Precision roasting.<br /><em>Everyday ritual.</em>
+          </h1>
+          <p class="hero-lead">
+            We roast expressive, traceable coffees in small batches, then help
+            you bring their best qualities into the cup—one measured pour at a
+            time.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-brand" href="beans.html"
+              >Explore single origins
+              <i class="bi bi-arrow-up-right" aria-hidden="true"></i
+            ></a>
+            <button
+              class="btn btn-outline-brand"
+              type="button"
+              data-bs-toggle="modal"
+              data-bs-target="#gearModal"
+            >
+              Essential gear guide
+            </button>
+          </div>
+          <div class="craft-points">
+            <span
+              ><i class="bi bi-check2-circle" aria-hidden="true"></i> Traceable
+              lots</span
+            >
+            <span
+              ><i class="bi bi-check2-circle" aria-hidden="true"></i>
+              Roast-to-order</span
+            >
+            <span
+              ><i class="bi bi-check2-circle" aria-hidden="true"></i>
+              Brew-tested</span
+            >
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <div class="hero-image">
+            <img
+              src="images/hero-pourover.jpg"
+              alt="A Chemex pour-over setup with a gooseneck kettle, coffee server, and cup on a wooden table"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </div>
+          <figcaption class="batch-tag">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>
+              <small>LIVE ROAST BATCH #042</small>
+              <strong>ETHIOPIA WORKA SAKARO</strong>
+              <code>BREW 93°C / LIGHT</code>
+            </span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="metrics-band" aria-label="BrewLab precision metrics">
+        <div class="container metrics-grid">
+          <div>
+            <span class="metric-number" data-count="93">0</span
+            ><span class="metric-unit">°C</span>
+            <p>Ideal brew temperature</p>
+          </div>
+          <div>
+            <span class="metric-number" data-count="18">0</span>
+            <p>Direct-trade farm lots</p>
+          </div>
+          <div>
+            <span class="metric-number" data-count="48">0</span
+            ><span class="metric-unit">hrs</span>
+            <p>Max roast-to-dispatch window</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section-pad calculator-section"
+        id="calculator"
+        aria-labelledby="calculator-title"
+      >
+        <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR COUNTERTOP LAB</p>
+            <h2 id="calculator-title">Build your next <em>pour.</em></h2>
+          </div>
+          <p>
+            Dial in dose, ratio, and temperature. We’ll translate the numbers
+            into a calm, repeatable brew plan.
+          </p>
+        </div>
+        <div class="calculator-layout">
+          <form
+            class="calculator-controls"
+            id="brewCalculator"
+            aria-label="Brew calculator controls"
+          >
+            <label class="form-label" for="beanPresetSelect"
+              >Load bean preset</label
+            >
+            <select class="form-select mb-4" id="beanPresetSelect">
+              <option value="">Choose an origin…</option>
+            </select>
+            <label class="form-label" for="coffeeDoseInput"
+              >Coffee dose
+              <span class="spec-mono" id="doseReadout">15 g</span></label
+            >
+            <div class="dose-control">
+              <input
+                class="form-range"
+                type="range"
+                id="coffeeDoseInput"
+                min="10"
+                max="40"
+                step="1"
+                value="15"
+              />
+              <output for="coffeeDoseInput" id="doseOutput">15 g</output>
+            </div>
+            <div class="preset-row">
+              <button
+                type="button"
+                class="preset-btn active"
+                data-dose="15"
+                aria-pressed="true"
+              >
+                15 g <small>Solo</small>
+              </button>
+              <button
+                type="button"
+                class="preset-btn"
+                data-dose="20"
+                aria-pressed="false"
+              >
+                20 g <small>Mug</small>
+              </button>
+              <button
+                type="button"
+                class="preset-btn"
+                data-dose="30"
+                aria-pressed="false"
+              >
+                30 g <small>Carafe</small>
+              </button>
+            </div>
+            <label class="form-label mt-4" for="brewRatioInput"
+              >Brew ratio
+              <span class="spec-mono" id="ratioReadout">1:16.0</span></label
+            >
+            <input
+              class="form-range"
+              type="range"
+              id="brewRatioInput"
+              min="13"
+              max="17.5"
+              step="0.5"
+              value="16"
+            />
+            <div class="range-ends">
+              <span>1:13.0 · richer</span><span>1:17.5 · lighter</span>
+            </div>
+            <label class="form-label mt-4" for="brewTempInput"
+              >Water temperature
+              <span class="spec-mono" id="tempReadout">93°C</span></label
+            >
+            <input
+              class="form-range"
+              type="range"
+              id="brewTempInput"
+              min="85"
+              max="96"
+              step="1"
+              value="93"
+            />
+            <div class="range-ends"><span>85°C</span><span>96°C</span></div>
+            <p class="calculator-note">
+              <i class="bi bi-rulers" aria-hidden="true"></i> A recipe is a
+              starting point. Taste the cup, then change one variable at a time.
+            </p>
+          </form>
+
+          <section class="brew-output" aria-label="Calculated brew plan">
+            <p id="brewStatus" class="visually-hidden" aria-live="polite"></p>
+            <div class="brew-output-grid">
+              <div class="brew-output-main">
+                <div class="output-top">
+                  <span class="eyebrow">YOUR BREW CARD</span>
+                  <span class="badge-spec">POUR-OVER / 02</span>
+                </div>
+                <div class="water-total">
+                  <span id="waterTotal">240</span><small>ml total water</small>
+                </div>
+                <div class="output-specs">
+                  <div>
+                    <span>Bloom water · 0:00–0:45</span
+                    ><strong id="bloomWater">45 ml</strong>
+                  </div>
+                  <div>
+                    <span>Target temperature</span
+                    ><strong id="targetTemp">93°C</strong>
+                  </div>
+                  <div>
+                    <span>Grind guidance</span
+                    ><strong id="grindGuide">Medium-fine · sea salt</strong>
+                  </div>
+                </div>
+                <h3>Three-stage pour schedule</h3>
+                <ol class="pour-schedule" id="pourSchedule">
+                  <li data-stage="bloom" class="active">
+                    <span>00:00–00:44</span>
+                    <div>
+                      <strong>Bloom</strong
+                      ><small>45 ml · wet all grounds</small>
+                    </div>
+                  </li>
+                  <li data-stage="main">
+                    <span>00:45–01:29</span>
+                    <div>
+                      <strong>Main pour</strong
+                      ><small>To 180 ml · slow spirals</small>
+                    </div>
+                  </li>
+                  <li data-stage="drawdown">
+                    <span>01:30–02:45</span>
+                    <div>
+                      <strong>Drawdown</strong
+                      ><small>To 240 ml · gentle center pour</small>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+              <div class="brew-output-side">
+                <div
+                  class="brew-timer"
+                  role="group"
+                  aria-label="Live brew stopwatch"
+                >
+                  <div class="timer-readout">
+                    <span class="eyebrow">LIVE BREW TIMER</span>
+                    <strong
+                      id="brewTimerDisplay"
+                      class="spec-mono"
+                      role="timer"
+                      aria-live="off"
+                      >00:00</strong
+                    >
+                    <p id="brewTimerCue" aria-live="polite">
+                      Bloom: pour 45 ml and saturate all grounds.
+                    </p>
+                  </div>
+                  <div class="timer-actions">
+                    <button
+                      type="button"
+                      class="btn btn-brand btn-sm"
+                      id="brewTimerStart"
+                    >
+                      Start
+                    </button>
+                    <button
+                      type="button"
+                      class="btn btn-outline-brand btn-sm"
+                      id="brewTimerPause"
+                      disabled
+                    >
+                      Pause
+                    </button>
+                    <button
+                      type="button"
+                      class="btn btn-outline-brand btn-sm"
+                      id="brewTimerReset"
+                    >
+                      Reset
+                    </button>
+                  </div>
+                </div>
+                <div class="flavor-balance">
+                  <div class="balance-heading">
+                    <h3>Extraction &amp; flavor balance</h3>
+                    <span id="balanceZone">Balanced Extraction Zone</span>
+                  </div>
+                  <div class="balance-row">
+                    <span>Clarity / Acidity</span>
+                    <div
+                      class="progress"
+                      role="progressbar"
+                      aria-label="Clarity and acidity"
+                      aria-valuenow="60"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    >
+                      <div
+                        class="progress-bar clarity-bar"
+                        id="clarityBar"
+                        style="width: 60%"
+                      ></div>
+                    </div>
+                    <strong id="clarityValue">60%</strong>
+                  </div>
+                  <div class="balance-row">
+                    <span>Body / Sweetness</span>
+                    <div
+                      class="progress"
+                      role="progressbar"
+                      aria-label="Body and sweetness"
+                      aria-valuenow="40"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    >
+                      <div
+                        class="progress-bar body-bar"
+                        id="bodyBar"
+                        style="width: 40%"
+                      ></div>
+                    </div>
+                    <strong id="bodyValue">40%</strong>
+                  </div>
+                </div>
+                <p class="output-note">
+                  <i class="bi bi-info-circle" aria-hidden="true"></i> Aim for a
+                  2:30–3:00 drawdown. Adjust grind before changing the ratio;
+                  the balance bars are a guided estimate, not measured
+                  extraction data.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+        </div>
+      </section>
+
+      <section
+        class="section-pad featured-section"
+        aria-labelledby="featured-title"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">ROASTED IN SMALL RELEASES</p>
+              <h2 id="featured-title">Meet the current <em>lots.</em></h2>
+            </div>
+            <a class="text-link" href="beans.html"
+              >Browse all six origins
+              <i class="bi bi-arrow-up-right" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+        <div class="row g-4" id="featuredBeans"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <img class="footer-logo" src="images/label-logo.png" alt="BrewLab roasters badge" width="520" height="512" />
+          <a class="footer-brand" href="index.html"
+            >BrewLab <em>Roasters</em></a
+          >
+          <p>
+            Small-batch coffee, clear provenance, and better everyday
+            brewing—made in Shanghai.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              ><i class="bi bi-instagram" aria-hidden="true"></i
+            ></a>
+            <a
+              href="https://www.youtube.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+              ><i class="bi bi-youtube" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+        <div>
+          <h2>Find the lab</h2>
+          <p>West Bund, Xuhui District<br />Shanghai, China</p>
+          <p>Wed–Sun · 10:00–18:00</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <a href="beans.html">Single-origin library</a>
+          <a href="guide.html">Brew guide &amp; visit</a>
+          <a href="index.html#calculator">Brew calculator</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 BrewLab Roasters</span>
+        <span>Roasted with care. Brewed with curiosity.</span>
+      </div>
+    </footer>
+
+    <div
+      class="modal fade"
+      id="gearModal"
+      tabindex="-1"
+      aria-labelledby="gearModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content gear-modal">
+          <div class="modal-header">
+            <div>
+              <p class="eyebrow">THE HOME BREW BENCH</p>
+              <h2 class="modal-title" id="gearModalLabel">
+                Four pieces. One better cup.
+              </h2>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">
+                <strong>01 / V60 or Origami dripper</strong
+                ><span
+                  >Choose a cone that fits your preferred paper and flow.</span
+                >
+              </li>
+              <li class="list-group-item">
+                <strong>02 / Variable-temperature gooseneck kettle</strong
+                ><span
+                  >Controlled, steady pours without disturbing the bed.</span
+                >
+              </li>
+              <li class="list-group-item">
+                <strong>03 / Burr grinder</strong
+                ><span
+                  >Consistent particle size is the most useful upgrade.</span
+                >
+              </li>
+              <li class="list-group-item">
+                <strong>04 / 0.1 g scale with timer</strong
+                ><span>Repeat dose, water, and timing with confidence.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <a href="guide.html" class="btn btn-brand">Read the brew guide</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

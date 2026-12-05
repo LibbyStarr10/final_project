@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore BrewLab's six single-origin coffee lots: processing methods, elevation, varietals, tasting notes, and starting brew recipes."
+    />
+    <meta name="theme-color" content="#111111" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Single-Origin Bean Library — BrewLab Roasters"
+    />
+    <meta
+      property="og:description"
+      content="Six traceable lots from Ethiopia, Colombia, Panama, Kenya, Guatemala, and Costa Rica, with roast logs and brew recommendations."
+    />
+    <meta property="og:image" content="images/bean-ethiopia.jpg" />
+    <title>Single-Origin Bean Library — BrewLab Roasters</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23F4F3EF' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&amp;family=DM+Sans:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body id="top" data-page="beans">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div
+      id="coffeeFactBar"
+      class="coffee-fact-bar"
+      role="status"
+      aria-live="polite"
+    ></div>
+
+    <header class="site-navbar">
+      <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">
+            <img class="brand-logo" src="images/label-logo.png" alt="" width="520" height="512" />
+            <span>BrewLab</span>
+            <span class="brand-sub">ROASTERS</span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="beans.html"
+                  >Single-Origin Beans</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="guide.html">Brew Guide &amp; Visit</a>
+              </li>
+              <li class="nav-item ms-lg-3">
+                <a class="btn btn-brand btn-sm" href="index.html#calculator"
+                  >Brew Calculator
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="subpage-hero container" aria-labelledby="library-title">
+        <p class="eyebrow">
+          2026 HARVEST ARCHIVE <span>//</span> SIX TRACEABLE LOTS
+        </p>
+        <h1 id="library-title">Single-origin<br /><em>bean library.</em></h1>
+        <p>
+          Every lot has a place, a process, and a distinct way it likes to be
+          brewed. Compare the details, then save a tasting flight for your next
+          cupping.
+        </p>
+      </section>
+
+      <section class="catalog-section" aria-labelledby="catalog-title">
+        <div class="container">
+        <h2 id="catalog-title" class="visually-hidden">
+          Browse the coffee catalog
+        </h2>
+        <div class="catalog-toolbar">
+          <div
+            class="filter-group"
+            role="group"
+            aria-label="Filter by processing method"
+          >
+            <button
+              class="filter-btn active"
+              type="button"
+              data-process="all"
+              aria-pressed="true"
+            >
+              All origins <span>6</span>
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-process="Washed"
+              aria-pressed="false"
+            >
+              Washed
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-process="Natural"
+              aria-pressed="false"
+            >
+              Natural
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-process="Honey"
+              aria-pressed="false"
+            >
+              Honey
+            </button>
+          </div>
+          <label class="search-field">
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <input
+              id="beanSearchInput"
+              type="search"
+              placeholder="Search origin, varietal, tasting note…"
+              aria-label="Search coffee lots"
+            />
+          </label>
+        </div>
+
+        <div class="flight-panel">
+          <button
+            class="flight-toggle"
+            id="flightToggle"
+            type="button"
+            aria-expanded="true"
+            aria-controls="tastingFlightPanel"
+          >
+            <span
+              ><i class="bi bi-bookmark-heart" aria-hidden="true"></i> Your
+              tasting flight <small id="savedCount">0 saved</small></span
+            >
+            <i class="bi bi-chevron-down" aria-hidden="true"></i>
+          </button>
+          <div id="tastingFlightPanel">
+            <div id="tastingFlightItems" class="flight-items">
+              <p class="flight-empty">
+                Save a lot below to start building a tasting flight.
+              </p>
+            </div>
+            <button
+              class="btn btn-sm btn-outline-brand"
+              id="clearFlightBtn"
+              type="button"
+            >
+              Clear flight
+            </button>
+          </div>
+          <p id="flightLive" class="visually-hidden" aria-live="polite"></p>
+        </div>
+        </div>
+
+        <div class="catalog-grid" id="beanCatalogGrid"></div>
+        <div class="container">
+        <p id="catalogStatus" class="visually-hidden" aria-live="polite">
+          6 lots shown.
+        </p>
+        <p class="no-results" id="noBeansFound" hidden>
+          No lots match that combination. Try another process or search term.
+        </p>
+        </div>
+      </section>
+
+      <section
+        class="section-pad comparison-section"
+        aria-labelledby="comparison-title"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">ORIGIN AT A GLANCE</p>
+              <h2 id="comparison-title">Compare the <em>cup.</em></h2>
+            </div>
+            <p>
+              Use this quick reference to compare elevation, processing, and our
+              starting brew ratio. Open any bean card’s roast log for
+              development ratio and detailed cupping notes.
+            </p>
+          </div>
+          <div class="table-responsive">
+            <table class="table align-middle origin-table">
+              <caption class="visually-hidden">
+                Comparison of six BrewLab single-origin coffee lots
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Origin / lot</th>
+                  <th scope="col">Elevation</th>
+                  <th scope="col">Process</th>
+                  <th scope="col">Primary notes</th>
+                  <th scope="col">Ratio · Temp</th>
+                  <th scope="col">Grind</th>
+                </tr>
+              </thead>
+              <tbody id="originComparisonBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div
+      class="modal fade"
+      id="roastLogModal"
+      tabindex="-1"
+      aria-labelledby="roastLogModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content roast-log-modal">
+          <div class="modal-header">
+            <div>
+              <p class="eyebrow">MICRO-LOT ARCHIVE</p>
+              <h2 class="modal-title" id="roastLogModalLabel">Roast log</h2>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close roast log"
+            ></button>
+          </div>
+          <div class="modal-body" id="roastLogBody"></div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <img class="footer-logo" src="images/label-logo.png" alt="BrewLab roasters badge" width="520" height="512" />
+          <a class="footer-brand" href="index.html"
+            >BrewLab <em>Roasters</em></a
+          >
+          <p>
+            Small-batch coffee, clear provenance, and better everyday
+            brewing—made in Shanghai.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              ><i class="bi bi-instagram" aria-hidden="true"></i
+            ></a>
+            <a
+              href="https://www.youtube.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+              ><i class="bi bi-youtube" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+        <div>
+          <h2>Find the lab</h2>
+          <p>West Bund, Xuhui District<br />Shanghai, China</p>
+          <p>Wed–Sun · 10:00–18:00</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <a href="index.html">Home &amp; calculator</a>
+          <a href="guide.html">Brew guide &amp; visit</a>
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 BrewLab Roasters</span>
+        <span>Roasted with care. Brewed with curiosity.</span>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

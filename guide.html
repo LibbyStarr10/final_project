@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="BrewLab's four-stage V60 pour-over guide, extraction troubleshooting, and details for visiting the West Bund tasting room in Shanghai."
+    />
+    <meta name="theme-color" content="#111111" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Brew Guide &amp; Visit — BrewLab Roasters"
+    />
+    <meta
+      property="og:description"
+      content="A calm, repeatable four-stage V60 method, extraction targets, troubleshooting, and a West Bund tasting-room invitation."
+    />
+    <meta property="og:image" content="images/brew-v60-steps.jpg" />
+    <title>Brew Guide &amp; Visit — BrewLab Roasters</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23F4F3EF' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&amp;family=DM+Sans:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body id="top" data-page="guide">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div
+      id="coffeeFactBar"
+      class="coffee-fact-bar"
+      role="status"
+      aria-live="polite"
+    ></div>
+
+    <header class="site-navbar">
+      <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">
+            <img class="brand-logo" src="images/label-logo.png" alt="" width="520" height="512" />
+            <span>BrewLab</span>
+            <span class="brand-sub">ROASTERS</span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="beans.html">Single-Origin Beans</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="guide.html"
+                  >Brew Guide &amp; Visit</a
+                >
+              </li>
+              <li class="nav-item ms-lg-3">
+                <a class="btn btn-brand btn-sm" href="index.html#calculator"
+                  >Brew Calculator
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="subpage-hero container" aria-labelledby="guide-title">
+        <p class="eyebrow">EXTRACTION SCIENCE <span>//</span> TASTING ROOM</p>
+        <h1 id="guide-title">Master the pour.<br /><em>Visit the lab.</em></h1>
+        <p>
+          Good brewing is a sequence of small, repeatable decisions. Use this
+          four-stage guide, troubleshoot your cup, or join us at the West Bund
+          tasting table.
+        </p>
+      </section>
+
+      <section class="section-pad guide-section" aria-labelledby="method-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">THE V60 METHOD</p>
+              <h2 id="method-title">Four stages to a <em>clear cup.</em></h2>
+            </div>
+            <p>
+              Starting point: 15 g coffee, 240 g water, medium-fine grind, and a
+              total brew time around 2:45.
+            </p>
+          </div>
+        </div>
+
+        <div class="guide-layout">
+            <figure class="guide-figure">
+              <div class="guide-image">
+                <img
+                  src="images/brew-v60-steps.jpg"
+                  alt="A brew bench lined with a Chemex, AeroPress, metal dripper, and copper V60 beside cupping cups."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption class="image-caption">
+                The West Bund brew bench: one method, many brewers, and a cup
+                for every comparison.
+              </figcaption>
+            </figure>
+
+            <div class="timeline" id="brewTimeline">
+              <button
+                class="timeline-step active"
+                type="button"
+                aria-pressed="true"
+              >
+                <span class="step-number">01</span>
+                <span
+                  ><strong>Rinse &amp; preheat</strong
+                  ><small
+                    >Wet the filter, warm the brewer, and discard rinse
+                    water.</small
+                  ><code>Before 0:00</code></span
+                >
+              </button>
+              <button class="timeline-step" type="button" aria-pressed="false">
+                <span class="step-number">02</span>
+                <span
+                  ><strong>Bloom &amp; degas</strong
+                  ><small
+                    >Pour 45 g, saturate all grounds, and let bubbles
+                    release.</small
+                  ><code>0:00–0:45</code></span
+                >
+              </button>
+              <button class="timeline-step" type="button" aria-pressed="false">
+                <span class="step-number">03</span>
+                <span
+                  ><strong>Spiraling main pour</strong
+                  ><small
+                    >Pour slowly in concentric circles, avoiding the paper
+                    wall.</small
+                  ><code>0:45–1:30</code></span
+                >
+              </button>
+              <button class="timeline-step" type="button" aria-pressed="false">
+                <span class="step-number">04</span>
+                <span
+                  ><strong>Gentle swirl &amp; drawdown</strong
+                  ><small
+                    >Level the bed with a soft swirl and let water drain.</small
+                  ><code>1:30–2:45</code></span
+                >
+              </button>
+              <p class="timeline-tip" id="timelineTip">
+                Start with an even, gentle pour. The filter should sit flush
+                against the brewer wall.
+              </p>
+            </div>
+          </div>
+
+        <div class="extraction-targets">
+          <div class="container">
+            <p class="eyebrow">BREWLAB EXTRACTION TARGETS</p>
+            <div class="target-grid">
+              <article>
+                <span>WATER CHEMISTRY</span><strong>85–110 ppm TDS</strong
+                ><small>40 ppm KH · balanced mineral profile</small>
+              </article>
+              <article>
+                <span>TARGET EXTRACTION YIELD</span
+                ><strong>19.5%–21.5% EY</strong
+                ><small>Use as a tasting reference, not a rule</small>
+              </article>
+              <article>
+                <span>FILTER &amp; FLOW</span><strong>Abaca paper</strong
+                ><small>2:30–2:55 total brew time</small>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section-pad troubleshooting"
+        aria-labelledby="troubleshooting-title"
+      >
+        <div class="container narrow-container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">TROUBLESHOOTING</p>
+              <h2 id="troubleshooting-title">Read the <em>cup.</em></h2>
+            </div>
+            <p>
+              Change one variable at a time. Taste first, then use the symptom
+              as a clue.
+            </p>
+          </div>
+          <div class="accordion" id="extractionAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#issueSour"
+                  aria-expanded="true"
+                  aria-controls="issueSour"
+                >
+                  Why does my coffee taste sour or thin?
+                </button>
+              </h3>
+              <div
+                id="issueSour"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#extractionAccordion"
+              >
+                <div class="accordion-body">
+                  This can indicate under-extraction. Try a slightly finer
+                  grind, a warmer brew temperature, or a longer contact time.
+                  Keep the dose and ratio steady while testing.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#issueBitter"
+                  aria-expanded="false"
+                  aria-controls="issueBitter"
+                >
+                  Why is the finish harsh or bitter?
+                </button>
+              </h3>
+              <div
+                id="issueBitter"
+                class="accordion-collapse collapse"
+                data-bs-parent="#extractionAccordion"
+              >
+                <div class="accordion-body">
+                  A very fine grind or long drawdown can push extraction too
+                  far. Go a little coarser and check for channeling; avoid
+                  aggressive swirling that stalls the bed.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#issueWater"
+                  aria-expanded="false"
+                  aria-controls="issueWater"
+                >
+                  How do water minerals affect extraction?
+                </button>
+              </h3>
+              <div
+                id="issueWater"
+                class="accordion-collapse collapse"
+                data-bs-parent="#extractionAccordion"
+              >
+                <div class="accordion-body">
+                  General hardness (GH) contributes minerals that interact with
+                  flavor compounds; carbonate hardness (KH) buffers acidity.
+                  Extremely soft or highly alkaline water can mute balance. Use
+                  clean, moderately mineralized water and keep it consistent.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#issueRest"
+                  aria-expanded="false"
+                  aria-controls="issueRest"
+                >
+                  How long should coffee rest after roasting?
+                </button>
+              </h3>
+              <div
+                id="issueRest"
+                class="accordion-collapse collapse"
+                data-bs-parent="#extractionAccordion"
+              >
+                <div class="accordion-body">
+                  Many filter coffees become more expressive after several days
+                  of rest as excess carbon dioxide dissipates. Start tasting
+                  around day 5–7, then follow the coffee’s response rather than
+                  a rigid rule.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section-pad reserve-section"
+        id="reserve"
+        aria-labelledby="reserve-title"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">COME TASTE WITH US</p>
+              <h2 id="reserve-title">Meet us at the <em>table.</em></h2>
+            </div>
+            <p>
+              Reserve a public cupping, book a focused pour-over session, or ask
+              for a cafe sample set.
+            </p>
+          </div>
+
+          <div class="reserve-layout">
+            <div class="reservation-card">
+              <div
+                id="bookingSuccessAlert"
+                class="alert alert-success"
+                role="status"
+                tabindex="-1"
+                hidden
+              ></div>
+              <div
+                id="bookingErrorAlert"
+                class="alert alert-danger"
+                role="alert"
+                tabindex="-1"
+                hidden
+              ></div>
+              <form
+                id="cuppingForm"
+                novalidate
+                aria-label="Cupping and wholesale inquiry"
+              >
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <label class="form-label" for="guestName"
+                      >Full name <span class="form-hint">Required</span></label
+                    >
+                    <input
+                      class="form-control"
+                      id="guestName"
+                      name="name"
+                      autocomplete="name"
+                      required
+                    />
+                  </div>
+                  <div class="col-sm-6">
+                    <label class="form-label" for="guestEmail"
+                      >Email <span class="form-hint">Required</span></label
+                    >
+                    <input
+                      class="form-control"
+                      id="guestEmail"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      required
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="sessionType"
+                      >Session type
+                      <span class="form-hint">Required</span></label
+                    >
+                    <select
+                      class="form-select"
+                      id="sessionType"
+                      name="session"
+                      required
+                    >
+                      <option value="">Choose a session</option>
+                      <option>Weekend Public Cupping — Free</option>
+                      <option>1-on-1 V60 Pour-Over Workshop</option>
+                      <option>Wholesale / Cafe Sample</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="preferredDate"
+                      >Preferred date
+                      <span class="form-hint">Required</span></label
+                    >
+                    <input
+                      class="form-control"
+                      id="preferredDate"
+                      name="date"
+                      type="date"
+                      required
+                    />
+                  </div>
+                  <fieldset class="col-12">
+                    <legend class="form-label">
+                      Flavor preferences <span class="form-hint">Optional</span>
+                    </legend>
+                    <div class="check-cluster">
+                      <label
+                        ><input
+                          type="checkbox"
+                          name="flavor"
+                          value="Bright &amp; floral"
+                        />
+                        Bright &amp; floral</label
+                      >
+                      <label
+                        ><input type="checkbox" name="flavor" value="Fruity" />
+                        Fruity</label
+                      >
+                      <label
+                        ><input
+                          type="checkbox"
+                          name="flavor"
+                          value="Chocolatey"
+                        />
+                        Chocolatey</label
+                      >
+                      <label
+                        ><input
+                          type="checkbox"
+                          name="flavor"
+                          value="Tea-like"
+                        />
+                        Tea-like</label
+                      >
+                    </div>
+                  </fieldset>
+                  <div class="col-12">
+                    <label class="form-label" for="specialNotes"
+                      >Special notes
+                      <span class="form-hint">Optional</span></label
+                    >
+                    <textarea
+                      class="form-control"
+                      id="specialNotes"
+                      name="notes"
+                      rows="4"
+                      maxlength="250"
+                      aria-describedby="notesCount"
+                      placeholder="Accessibility needs, questions, or coffees you love…"
+                    ></textarea>
+                    <div class="char-counter">
+                      <span id="notesCount">0</span> / 250
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-brand" type="submit">
+                      Send inquiry
+                      <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                    </button>
+                    <p class="form-hint">
+                      This demo form shows a local confirmation; it does not
+                      send email or reserve a seat.
+                    </p>
+                  </div>
+                </div>
+              </form>
+              <div id="bookingSummary" class="booking-summary" hidden></div>
+            </div>
+
+            <aside class="visit-card" aria-labelledby="visit-title">
+              <div class="tasting-image">
+                <img
+                  src="images/tasting-room.jpg"
+                  alt="BrewLab tasting room with a teal sofa, oak tables, and coffee plants beside tall windows"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="visit-details">
+                <p class="eyebrow">WEST BUND TASTING ROOM</p>
+                <h3 id="visit-title">Find your way to the lab.</h3>
+                <p>West Bund, Xuhui District<br />Shanghai, China</p>
+                <table class="table table-sm hours-table">
+                  <caption class="visually-hidden">
+                    Tasting room opening hours
+                  </caption>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Wed–Fri</th>
+                      <td>10:00–18:00</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Sat–Sun</th>
+                      <td>10:00–18:00</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Mon–Tue</th>
+                      <td>Closed</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <div class="map-frame">
+                  <iframe
+                    title="Map of Shanghai's West Bund art district"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=121.445%2C31.16%2C121.495%2C31.20&amp;layer=mapnik&amp;marker=31.18%2C121.47"
+                    loading="eager"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
+                <p class="form-hint">
+                  General West Bund location shown.
+                  <a
+                    href="https://www.openstreetmap.org/?mlat=31.18&amp;mlon=121.47#map=14/31.18/121.47"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Open in OpenStreetMap</a
+                  >. Confirm exact visit details with the team before traveling.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <img class="footer-logo" src="images/label-logo.png" alt="BrewLab roasters badge" width="520" height="512" />
+          <a class="footer-brand" href="index.html"
+            >BrewLab <em>Roasters</em></a
+          >
+          <p>
+            Small-batch coffee, clear provenance, and better everyday
+            brewing—made in Shanghai.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              ><i class="bi bi-instagram" aria-hidden="true"></i
+            ></a>
+            <a
+              href="https://www.youtube.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+              ><i class="bi bi-youtube" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+        <div>
+          <h2>Find the lab</h2>
+          <p>West Bund, Xuhui District<br />Shanghai, China</p>
+          <p>Wed–Sun · 10:00–18:00</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <a href="index.html">Home &amp; calculator</a>
+          <a href="beans.html">Single-origin library</a>
+          <a href="#reserve">Reserve a visit</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 BrewLab Roasters</span>
+        <span>Roasted with care. Brewed with curiosity.</span>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
